@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-17T10:58:26-03:00",
+  "count": 4,
+  "latest": "2026-12-17_07-48-50",
+  "reports": [
+    {
+      "slug": "2026-12-17_07-48-50",
+      "date_label": "17 dez 2026",
+      "time_label": "07:48",
+      "iso_stamp": "2026-12-17T07:48:50",
+      "coverage": "2026-12-16 08:06:30 a 2026-12-17 07:45:10",
+      "counts": "652 linhas (650 mensagens datadas)",
+      "path": "relatorios/2026-12-17_07-48-50.html"
+    },
+    {
+      "slug": "2026-12-16_08-05-00",
+      "date_label": "16 dez 2026",
+      "time_label": "08:05",
+      "iso_stamp": "2026-12-16T08:05:00",
+      "coverage": "2026-12-14 09:28:33 a 2026-12-16 08:01:17",
+      "counts": "1.754 linhas / 1.748 mensagens",
+      "path": "relatorios/2026-12-16_08-05-00.html"
+    },
+    {
+      "slug": "2026-12-14_09-27-22",
+      "date_label": "14 dez 2026",
+      "time_label": "09:27",
+      "iso_stamp": "2026-12-14T09:27:22",
+      "coverage": "2026-12-13 13:02:31",
+      "counts": "564 linhas / 561 mensagens",
+      "path": "relatorios/2026-12-14_09-27-22.html"
+    },
+    {
+      "slug": "2026-12-11_08-25-37",
+      "date_label": "11 dez 2026",
+      "time_label": "08:25",
+      "iso_stamp": "2026-12-11T08:25:37",
+      "coverage": "2026-12-10 00:34:10",
+      "counts": "647 linhas",
+      "path": "relatorios/2026-12-11_08-25-37.html"
+    }
+  ]
+}
