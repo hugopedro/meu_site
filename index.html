@@ -27,7 +27,7 @@
     .card { min-height: 440px; background: #dce3d1; border-radius: 180px 180px 8px 8px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
     .card::before, .card::after { content: ""; position: absolute; border: 1px solid #a9b99a; border-radius: 50%; width: 320px; height: 320px; }
     .card::after { width: 260px; height: 260px; }
-    .monogram { width: min(60%, 230px); height: auto; color: #526849; z-index: 1; overflow: visible; }
+    .monogram { width: min(60%, 230px); height: auto; z-index: 1; mix-blend-mode: multiply; }
     .card-label { position: absolute; bottom: 26px; font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: #647a4d; font-weight: 700; }
     footer { border-top: 1px solid #dcded3; color: #747d72; font-size: .8rem; padding: 24px 0; }
     @media (max-width: 700px) { .wrap { width: min(100% - 36px, 1100px); } header { padding: 24px 0; } main { padding: 55px 0 70px; } .hero { grid-template-columns: 1fr; gap: 45px; } .card { min-height: 310px; max-width: 390px; width: 100%; } .card::before { width: 240px; height: 240px; } .card::after { width: 190px; height: 190px; } }
@@ -46,7 +46,7 @@
         <p class="intro">Bem-vindo ao meu espaço pessoal. Este é só o começo: aos poucos, vou compartilhar por aqui minhas ideias, projetos e novidades.</p>
         <a class="button" href="#sobre">Conheça este espaço ↓</a>
       </section>
-      <div class="card" aria-hidden="true"><svg class="monogram" viewBox="0 0 240 190" role="img" aria-label="HP"><text x="18" y="145" fill="currentColor" font-family="Georgia, serif" font-size="145" font-weight="bold" font-style="italic" letter-spacing="-24">HP</text><path d="M115 20 L92 81 L110 76 L100 116 L139 54 L120 59 Z" fill="#dce3d1" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M179 22 l3 10 10 3 -10 3 -3 10 -3 -10 -10 -3 10 -3z" fill="currentColor"/><path d="M41 25 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="currentColor"/></svg><span class="card-label">hugopedro.tech · desde 2026</span></div>
+      <div class="card" aria-hidden="true"><img class="monogram" src="hp.png" alt="HP em estilo Harry Potter"><span class="card-label">hugopedro.tech · desde 2026</span></div>
     </div>
   </main>
   <footer><div class="wrap">© 2026 Hugo Pedro. Feito para começar.</div></footer>
