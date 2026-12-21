@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-17T10:58:26-03:00",
-  "count": 4,
-  "latest": "2026-12-17_07-48-50",
+  "generated_at": "2026-12-21T09:33:35-03:00",
+  "count": 5,
+  "latest": "2026-12-21_09-29-21",
   "reports": [
+    {
+      "slug": "2026-12-21_09-29-21",
+      "date_label": "21 dez 2026",
+      "time_label": "09:29",
+      "iso_stamp": "2026-12-21T09:29:21",
+      "coverage": "17/12/2026 07:49 a 21/12/2026 09:15 (horários do export)",
+      "counts": "4.099 linhas",
+      "path": "relatorios/2026-12-21_09-29-21.html"
+    },
     {
       "slug": "2026-12-17_07-48-50",
       "date_label": "17 dez 2026",
