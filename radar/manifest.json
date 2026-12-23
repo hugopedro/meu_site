@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-21T09:33:35-03:00",
-  "count": 5,
-  "latest": "2026-12-21_09-29-21",
+  "generated_at": "2026-12-23T08:04:18-03:00",
+  "count": 7,
+  "latest": "2026-12-23_07-56-38",
   "reports": [
+    {
+      "slug": "2026-12-23_07-56-38",
+      "date_label": "23 dez 2026",
+      "time_label": "07:56",
+      "iso_stamp": "2026-12-23T07:56:38",
+      "coverage": "22/12/2026 08:22 a 23/12/2026 07:56",
+      "counts": "894 mensagens (faixas 1–894 do índice)",
+      "path": "relatorios/2026-12-23_07-56-38.html"
+    },
+    {
+      "slug": "2026-12-22_07-59-01",
+      "date_label": "22 dez 2026",
+      "time_label": "07:59",
+      "iso_stamp": "2026-12-22T07:59:01",
+      "coverage": "21/12/2026 09:35 a 22/12/2026 07:26",
+      "counts": "967 linhas resumidas em cinco faixas",
+      "path": "relatorios/2026-12-22_07-59-01.html"
+    },
     {
       "slug": "2026-12-21_09-29-21",
       "date_label": "21 dez 2026",
